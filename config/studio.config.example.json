@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "host": "127.0.0.1",
+  "port": 18791,
+  "dataDir": "./data",
+  "reviewQueueDir": "./review_queue",
+  "allowedExtensionIds": [],
+  "allowAnyChromeOrEdgeExtensionOrigin": true,
+  "sync": {
+    "pollIntervalMinutes": 15,
+    "minPageLoadIntervalMinutes": 10,
+    "batchSize": 5,
+    "requestGapMs": 2000,
+    "paused": false,
+    "includeArchived": true,
+    "includeProjects": true
+  },
+  "privacy": {
+    "defaultAllowContent": false,
+    "authorizedProjectIds": [],
+    "authorizedConversationIds": [],
+    "authorizedTitlePrefixes": [
+      "[创作]",
+      "[Content]",
+      "[Video]",
+      "[Article]"
+    ],
+    "excludedProjectIds": [],
+    "excludedTitlePrefixes": [
+      "[私密]",
+      "[Private]",
+      "[科研]",
+      "[Research]",
+      "[医疗]",
+      "[Medical]"
+    ],
+    "redactSecretsInMarkdown": true,
+    "blockExternalModelWithoutExplicitGrant": true
+  },
+  "poller": {
+    "enabled": true,
+    "mode": "local_index_and_seed_only",
+    "externalModelDispatchEnabled": false,
+    "maxQueueItemsPerProbe": 10
+  }
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>ChatGPT Content Studio Sync</title>
+  <style>
+    body { font-family: "Microsoft YaHei", sans-serif; width: 320px; margin: 12px; color: #1f2937; }
+    h3 { margin: 0 0 8px; font-size: 15px; }
+    .box { background: #f3f4f6; border-radius: 6px; padding: 8px 10px; font-size: 12px; margin-bottom: 10px; line-height: 1.5; }
+    .err { background: #fee2e2; color: #991b1b; }
+    .row { display: flex; gap: 8px; margin-bottom: 8px; }
+    button { flex: 1; padding: 7px 10px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 600; }
+    #syncBtn { background: #2563eb; color: #fff; }
+    #pauseBtn { background: #e5e7eb; color: #111827; }
+    .note { font-size: 11px; color: #4b5563; line-height: 1.4; }
+  </style>
+</head>
+<body>
+  <h3>ChatGPT Content Studio Sync</h3>
+  <div id="statusBox" class="box">加载状态中…</div>
+  <div id="errorBox" class="box err" style="display:none;"></div>
+  <div class="row">
+    <button id="syncBtn">立即增量同步</button>
+    <button id="pauseBtn">暂停</button>
+  </div>
+  <div class="note">
+    • 登录态仅保留在浏览器内，绝不提取或上传 Cookie/Token。<br>
+    • 科研/医疗/私密/凭据对话在本地默认隔离，不会进入内容生成队列。
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

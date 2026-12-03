@@ -1,0 +1,14 @@
+# Strict privacy & local archive boundary: NEVER commit raw chats, archives, logs, or rendered outputs to public Git.
+data/
+vault/
+review_queue/
+staging/
+logs/
+*.zip
+*.mp4
+*.mkv
+*.wav
+*.mp3
+*.dpapi
+config/studio.config.local.json
+.env*

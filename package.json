@@ -1,0 +1,18 @@
+{
+  "name": "chatgpt-content-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Windows local-first ChatGPT incremental sync archive, privacy firewall, Agent Bridge poller bridge, and automated content production studio.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "serve": "node server/studio_cli.mjs serve",
+    "status": "node server/studio_cli.mjs status",
+    "probe": "node server/studio_cli.mjs probe",
+    "test": "node --test --test-isolation=none test/*.test.mjs",
+    "e2e": "node test/run_e2e_acceptance.mjs"
+  }
+}
